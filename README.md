@@ -1,65 +1,57 @@
-# Gerenciador de Tarefas
+# 🗂️ Gerenciador de Tarefas - TechFlow Solutions
 
-## Descrição
+## 📌 Descrição do Projeto
 
-O Gerenciador de Tarefas é um sistema web desenvolvido em Python utilizando Flask. O objetivo do projeto é permitir o gerenciamento simples de tarefas, aplicando conceitos de Engenharia de Software, metodologias ágeis e controle de qualidade.
+O Gerenciador de Tarefas é um sistema web desenvolvido em Python com Flask, cujo objetivo é simular um ambiente real de desenvolvimento ágil utilizando boas práticas de Engenharia de Software.
+
+O sistema permite o gerenciamento básico de tarefas com operações de CRUD (Criar, Ler, Atualizar e Excluir), além de integração com ferramentas de versionamento, testes automatizados e integração contínua.
 
 ---
 
-## Objetivo
+## 🎯 Objetivo
 
-Desenvolver um sistema básico de gerenciamento de tarefas utilizando:
+Desenvolver um sistema funcional de gerenciamento de tarefas aplicando conceitos de:
 
 - Python
 - Flask
-- GitHub
-- GitHub Actions
-- Pytest
+- Git e GitHub
+- GitHub Actions (CI/CD)
+- Pytest (testes automatizados)
+- Metodologias Ágeis (Kanban)
 
 ---
 
-## Funcionalidades
+## ⚙️ Funcionalidades
 
-- Adicionar tarefas
+- Criar tarefas
 - Listar tarefas
 - Excluir tarefas
-- Testes automatizados
-- Integração contínua com GitHub Actions
+- Execução de testes automatizados
+- Pipeline de integração contínua (CI/CD)
 
 ---
 
-## Tecnologias Utilizadas
+## 🧱 Estrutura do Projeto
 
-- Python 3
-- Flask
-- Pytest
-- GitHub
-- GitHub Actions
 
----
-
-## Estrutura do Projeto
-
-```
 Gerenciador-de-tarefas/
 │
-├── src/
-├── templates/
-├── static/
-├── tests/
-├── docs/
-├── .github/
-│   └── workflows/
+├── src/ # Código principal da aplicação
+├── templates/ # Interface web (HTML)
+├── static/ # Arquivos estáticos
+├── tests/ # Testes automatizados
+├── docs/ # Documentação
+├── .github/ # GitHub Actions (CI/CD)
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-```
+
 
 ---
 
-## Metodologia Ágil
+## 📊 Metodologia Ágil
 
-Foi utilizada a metodologia Kanban para organizar as atividades do projeto, dividindo-as em:
+O projeto foi organizado utilizando Kanban, separando as atividades em:
 
 - A Fazer
 - Em Progresso
@@ -67,51 +59,44 @@ Foi utilizada a metodologia Kanban para organizar as atividades do projeto, divi
 
 ---
 
-## Controle de Qualidade
+## 🧪 Controle de Qualidade
 
-Foi implementado um teste automatizado utilizando Pytest.
+Foram implementados testes automatizados utilizando Pytest.
 
-Os testes são executados automaticamente pelo GitHub Actions sempre que ocorre um Push ou Pull Request.
-
----
-
-## Mudança de Escopo
-
-Durante o desenvolvimento foi adicionada a funcionalidade de exclusão de tarefas.
-
-Essa mudança foi realizada para melhorar a usabilidade do sistema e permitir um gerenciamento mais eficiente das tarefas cadastradas.
+O GitHub Actions executa os testes automaticamente a cada push ou pull request, garantindo maior confiabilidade do sistema.
 
 ---
 
-## Como executar
+## 🔄 Mudança de Escopo
 
-1. Ative o ambiente virtual
+Durante o desenvolvimento, foi adicionada a funcionalidade de exclusão de tarefas.
 
-```
+Essa mudança foi necessária para melhorar a usabilidade e tornar o sistema mais completo dentro do escopo do projeto.
+
+---
+
+## ▶️ Como executar o projeto
+
+```bash
+# ativar ambiente virtual
 venv\Scripts\activate
-```
 
-2. Instale as dependências
-
-```
+# instalar dependências
 pip install -r requirements.txt
-```
 
-3. Execute o sistema
-
-```
+# executar aplicação
 python src/app.py
-```
-
-4. Abra o navegador
-
-```
-http://127.0.0.1:5000
-```
-
----
-
-## Autor
+👨‍💻 Autor
 
 Clayton França
 Curso: Análise e Desenvolvimento de Sistemas
+
+
+---
+
+# 💾 Depois disso você faz:
+
+```bash id="git2"
+git add README.md
+git commit -m "docs: corrige formatação e estrutura do README"
+git push
